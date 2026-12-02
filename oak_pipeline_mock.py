@@ -3,7 +3,7 @@ Mock OAK-D Pipeline for Testing and Development
 Generates synthetic detections when hardware is unavailable
 Used as fallback when depthai SDK is not installed
 """
-
+ 
 import numpy as np
 import cv2
 from typing import List, Dict, Tuple, Optional 
