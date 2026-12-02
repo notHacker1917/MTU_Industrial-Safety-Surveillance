@@ -6,7 +6,7 @@ Compute: YOLO26n inference on MyriadX VPU
 """ 
 
 import cv2
-import depthai as dai
+import depthai as dai 
 import numpy as np
 from typing import List, Dict, Tuple, Optional
 from collections import deque
