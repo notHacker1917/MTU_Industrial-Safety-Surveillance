@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Visual demo of the PPE tracking system.
-Runs the tracker with mock pipeline and displays results with annotated frame.
+Runs the tracker with mock pipeline and displays results with annotated frame. 
 """
 
 import cv2
