@@ -4,7 +4,7 @@
 #   or:  bash copy_to_pi.sh ubuntu@192.168.1.100
 
 set -e 
-
+ 
 if [ $# -ne 1 ]; then
     echo "Usage: $0 <pi-ip-or-user@ip>"
     echo "Examples:"
